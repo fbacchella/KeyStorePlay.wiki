@@ -1,3 +1,4 @@
+A little play using KeyStorePlay to discover java security evolution between each release. I generated a diff of security services and default SSL default settings between all installed version in my mac.
 
 ```
 for jvm in $(ls -1 /Library/Java/JavaVirtualMachines) ; do /Library/Java/JavaVirtualMachines/$jvm/Contents/Home/bin/java -jar target/keystoreplay.jar -s -d > /tmp/sp/$jvm ; done
