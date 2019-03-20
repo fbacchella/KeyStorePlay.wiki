@@ -3,7 +3,7 @@ A little play using KeyStorePlay to discover java security evolution between eac
 ```
 mkdir /tmp/sp
 for jvm in $(ls -1 /Library/Java/JavaVirtualMachines) ; do /Library/Java/JavaVirtualMachines/$jvm/Contents/Home/bin/java -jar target/keystoreplay.jar -s -d -P > /tmp/sp/$jvm ; done
-(cd /tmp/sp && eval $(ls -1 | sort -V | awk 'BEGIN {p=""} NR > 1 {print "diff", p,$0,"> /tmp/diff-" $0} {p=$0}'))
+(cd /tmp/sp && eval $(ls -1 | sort -V | awk 'BEGIN {p=""} NR > 1 {print "diff",p,$0,"> /tmp/diff-" $0,";"} {p=$0}'))
 for jvm in $(cd /tmp/sp && ls . | sort -V) ; do printf '# %s\n```\n' $jvm ; cat /tmp/diff-$jvm ; printf '```\n' ; done > /tmp/alldiffs
 ```
 
