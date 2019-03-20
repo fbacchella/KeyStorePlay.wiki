@@ -897,3 +897,84 @@ Difference against jdk1.8.0_162.jdk as jdk1.8.0_172 was release after jdk-9.
 415a398
 > jceks.key.serialFilter=java.base/java.lang.Enum;java.base/java.security.KeyRep;java.base/java.security.KeyRep$Type;java.base/javax.crypto.spec.SecretKeySpec;!*
 ```
+# jdk-11.jdk
+```
+8a9
+>     ChaCha20-Poly1305: [SunJCE]
+35a37
+>     RSASSA-PSS: [SunRsaSign]
+68a71,72
+>     ChaCha20: [SunJCE]
+>     ChaCha20-Poly1305: [SunJCE]
+103a108,110
+>     X25519: [SunEC]
+>     X448: [SunEC]
+>     XDH: [SunEC]
+108a116,119
+>     RSASSA-PSS: [SunRsaSign]
+>     X25519: [SunEC]
+>     X448: [SunEC]
+>     XDH: [SunEC]
+112a124
+>     ChaCha20: [SunJCE]
+136a149,152
+>     RSASSA-PSS: [SunRsaSign]
+>     X25519: [SunEC]
+>     X448: [SunEC]
+>     XDH: [SunEC]
+185a202
+>     TLSv1.3: [SunJSSE]
+236a254
+>     RSASSA-PSS: [SunRsaSign]
+254a273,274
+>     SHA512/224withRSA: [SunRsaSign]
+>     SHA512/256withRSA: [SunRsaSign]
+```
+# jdk-12.jdk
+```
+7d16
+<     PBE: [SunJCE]
+37c36
+<     RSASSA-PSS: [SunRsaSign]
+---
+>     RSASSA-PSS: [SunRsaSign, SunJSSE]
+116c115
+<     RSASSA-PSS: [SunRsaSign]
+---
+>     RSASSA-PSS: [SunRsaSign, SunJSSE]
+149c148
+<     RSASSA-PSS: [SunRsaSign]
+---
+>     RSASSA-PSS: [SunRsaSign, SunJSSE]
+162a162,167
+>     HmacPBESHA224: [SunJCE]
+>     HmacPBESHA256: [SunJCE]
+>     HmacPBESHA384: [SunJCE]
+>     HmacPBESHA512: [SunJCE]
+>     HmacPBESHA512/224: [SunJCE]
+>     HmacPBESHA512/256: [SunJCE]
+254c259
+<     RSASSA-PSS: [SunRsaSign]
+---
+>     RSASSA-PSS: [SunRsaSign, SunJSSE]
+264c269
+<     SHA224withRSA: [SunRsaSign]
+---
+>     SHA224withRSA: [SunRsaSign, SunJSSE]
+269c274
+<     SHA256withRSA: [SunRsaSign]
+---
+>     SHA256withRSA: [SunRsaSign, SunJSSE]
+272,274c277,279
+<     SHA384withRSA: [SunRsaSign]
+<     SHA512/224withRSA: [SunRsaSign]
+<     SHA512/256withRSA: [SunRsaSign]
+---
+>     SHA384withRSA: [SunRsaSign, SunJSSE]
+>     SHA512/224withRSA: [SunRsaSign, SunJSSE]
+>     SHA512/256withRSA: [SunRsaSign, SunJSSE]
+277c282
+<     SHA512withRSA: [SunRsaSign]
+---
+>     SHA512withRSA: [SunRsaSign, SunJSSE]
+```
