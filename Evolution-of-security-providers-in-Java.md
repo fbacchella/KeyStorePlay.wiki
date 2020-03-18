@@ -978,3 +978,124 @@ Difference against jdk1.8.0_162.jdk as jdk1.8.0_172 was release after jdk-9.
 ---
 >     SHA512withRSA: [SunRsaSign, SunJSSE]
 ```
+# jdk-12.jdk
+```
+18d17
+<     PBE: [SunJCE]
+38c37
+<     RSASSA-PSS: [SunRsaSign]
+---
+>     RSASSA-PSS: [SunRsaSign, SunJSSE]
+117c116
+<     RSASSA-PSS: [SunRsaSign]
+---
+>     RSASSA-PSS: [SunRsaSign, SunJSSE]
+150c149
+<     RSASSA-PSS: [SunRsaSign]
+---
+>     RSASSA-PSS: [SunRsaSign, SunJSSE]
+163a163,168
+>     HmacPBESHA224: [SunJCE]
+>     HmacPBESHA256: [SunJCE]
+>     HmacPBESHA384: [SunJCE]
+>     HmacPBESHA512: [SunJCE]
+>     HmacPBESHA512/224: [SunJCE]
+>     HmacPBESHA512/256: [SunJCE]
+255c260
+<     RSASSA-PSS: [SunRsaSign]
+---
+>     RSASSA-PSS: [SunRsaSign, SunJSSE]
+265c270
+<     SHA224withRSA: [SunRsaSign]
+---
+>     SHA224withRSA: [SunRsaSign, SunJSSE]
+270c275
+<     SHA256withRSA: [SunRsaSign]
+---
+>     SHA256withRSA: [SunRsaSign, SunJSSE]
+273,275c278,280
+<     SHA384withRSA: [SunRsaSign]
+<     SHA512/224withRSA: [SunRsaSign]
+<     SHA512/256withRSA: [SunRsaSign]
+---
+>     SHA384withRSA: [SunRsaSign, SunJSSE]
+>     SHA512/224withRSA: [SunRsaSign, SunJSSE]
+>     SHA512/256withRSA: [SunRsaSign, SunJSSE]
+278c283
+<     SHA512withRSA: [SunRsaSign]
+---
+>     SHA512withRSA: [SunRsaSign, SunJSSE]
+303d307
+< jdk.sasl.disabledMechanisms=
+```
+# jdk-13
+```
+37c37
+<     RSASSA-PSS: [SunRsaSign, SunJSSE]
+---
+>     RSASSA-PSS: [SunRsaSign]
+115,116c115,116
+<     RSA: [SunRsaSign, SunJSSE]
+<     RSASSA-PSS: [SunRsaSign, SunJSSE]
+---
+>     RSA: [SunRsaSign]
+>     RSASSA-PSS: [SunRsaSign]
+148,149c148,149
+<     RSA: [SunRsaSign, SunJSSE]
+<     RSASSA-PSS: [SunRsaSign, SunJSSE]
+---
+>     RSA: [SunRsaSign]
+>     RSASSA-PSS: [SunRsaSign]
+253c253
+<     MD2withRSA: [SunRsaSign, SunJSSE]
+---
+>     MD2withRSA: [SunRsaSign]
+255c255
+<     MD5withRSA: [SunRsaSign, SunJSSE]
+---
+>     MD5withRSA: [SunRsaSign]
+260c260
+<     RSASSA-PSS: [SunRsaSign, SunJSSE]
+---
+>     RSASSA-PSS: [SunRsaSign]
+265c265
+<     SHA1withRSA: [SunRsaSign, SunJSSE]
+---
+>     SHA1withRSA: [SunRsaSign]
+270c270
+<     SHA224withRSA: [SunRsaSign, SunJSSE]
+---
+>     SHA224withRSA: [SunRsaSign]
+275c275
+<     SHA256withRSA: [SunRsaSign, SunJSSE]
+---
+>     SHA256withRSA: [SunRsaSign]
+278,280c278,280
+<     SHA384withRSA: [SunRsaSign, SunJSSE]
+<     SHA512/224withRSA: [SunRsaSign, SunJSSE]
+<     SHA512/256withRSA: [SunRsaSign, SunJSSE]
+---
+>     SHA384withRSA: [SunRsaSign]
+>     SHA512/224withRSA: [SunRsaSign]
+>     SHA512/256withRSA: [SunRsaSign]
+283c283
+<     SHA512withRSA: [SunRsaSign, SunJSSE]
+---
+>     SHA512withRSA: [SunRsaSign]
+307a308
+> jdk.sasl.disabledMechanisms=
+```
+# jdk-14
+```
+306,307c306,308
+< jdk.certpath.disabledAlgorithms=MD2, MD5, SHA1 jdkCA & usage TLSServer, RSA keySize < 1024, DSA keySize < 1024, EC keySize < 224
+< jdk.jar.disabledAlgorithms=MD2, MD5, RSA keySize < 1024, DSA keySize < 1024
+---
+> jdk.certpath.disabledAlgorithms=MD2, MD5, SHA1 jdkCA & usage TLSServer, RSA keySize < 1024, DSA keySize < 1024, EC keySize < 224, include jdk.disabled.namedCurves
+> jdk.jar.disabledAlgorithms=MD2, MD5, RSA keySize < 1024, DSA keySize < 1024, include jdk.disabled.namedCurves
+> jdk.disabled.namedCurves=secp112r1, secp112r2, secp128r1, secp128r2, secp160k1, secp160r1, secp160r2, secp192k1, secp192r1, secp224k1, secp224r1, secp256k1, sect113r1, sect113r2, sect131r1, sect131r2, sect163k1, sect163r1, sect163r2, sect193r1, sect193r2, sect233k1, sect233r1, sect239k1, sect283k1, sect283r1, sect409k1, sect409r1, sect571k1, sect571r1, X9.62 c2tnb191v1, X9.62 c2tnb191v2, X9.62 c2tnb191v3, X9.62 c2tnb239v1, X9.62 c2tnb239v2, X9.62 c2tnb239v3, X9.62 c2tnb359v1, X9.62 c2tnb431r1, X9.62 prime192v2, X9.62 prime192v3, X9.62 prime239v1, X9.62 prime239v2, X9.62 prime239v3, brainpoolP256r1, brainpoolP320r1, brainpoolP384r1, brainpoolP512r1
+309c310
+< jdk.tls.disabledAlgorithms=SSLv3, RC4, DES, MD5withRSA, DH keySize < 1024, EC keySize < 224, 3DES_EDE_CBC, anon, NULL
+---
+> jdk.tls.disabledAlgorithms=SSLv3, RC4, DES, MD5withRSA, DH keySize < 1024, EC keySize < 224, 3DES_EDE_CBC, anon, NULL, include jdk.disabled.namedCurves
+```
