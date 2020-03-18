@@ -709,7 +709,7 @@ for jvm in $(cd /tmp/sp && ls . | sort -V) ; do printf '# %s\n```\n' $jvm ; cat 
 392a375
 > jceks.key.serialFilter=java.lang.Enum;java.security.KeyRep;java.security.KeyRep$Type;javax.crypto.spec.SecretKeySpec;!*
 ```
-# jdk-9.jdk
+# jdk-9
 
 Difference against jdk1.8.0_162.jdk as jdk1.8.0_172 was release after jdk-9.
 
@@ -843,10 +843,10 @@ Difference against jdk1.8.0_162.jdk as jdk1.8.0_172 was release after jdk-9.
 > jdk.tls.disabledAlgorithms=SSLv3, RC4, MD5withRSA, DH keySize < 1024, EC keySize < 224
 > jdk.tls.legacyAlgorithms=K_NULL, C_NULL, M_NULL, DHE_DSS_EXPORT, DHE_RSA_EXPORT, DH_anon_EXPORT, DH_DSS_EXPORT, DH_RSA_EXPORT, RSA_EXPORT, DH_anon, ECDH_anon, RC4_128, RC4_40, DES_CBC, DES40_CBC, 3DES_EDE_CBC
 ```
-# jdk-9.0.1.jdk
+# jdk-9.0.1
 ```
 ```
-# jdk-9.0.4.jdk
+# jdk-9.0.4
 ```
 341,344d340
 <     SSL_RSA_EXPORT_WITH_DES40_CBC_SHA
@@ -863,10 +863,10 @@ Difference against jdk1.8.0_162.jdk as jdk1.8.0_172 was release after jdk-9.
 > jdk.tls.disabledAlgorithms=SSLv3, RC4, MD5withRSA, DH keySize < 1024, EC keySize < 224, DES40_CBC, RC4_40
 > jdk.tls.legacyAlgorithms=K_NULL, C_NULL, M_NULL, DH_anon, ECDH_anon, RC4_128, RC4_40, DES_CBC, DES40_CBC, 3DES_EDE_CBC
 ```
-# jdk-10.jdk
+# jdk-10
 ```
 ```
-# jdk-10.0.1.jdk
+# jdk-10.0.1
 ```
 319,325d318
 <     TLS_ECDHE_ECDSA_WITH_3DES_EDE_CBC_SHA
@@ -897,7 +897,7 @@ Difference against jdk1.8.0_162.jdk as jdk1.8.0_172 was release after jdk-9.
 415a398
 > jceks.key.serialFilter=java.base/java.lang.Enum;java.base/java.security.KeyRep;java.base/java.security.KeyRep$Type;java.base/javax.crypto.spec.SecretKeySpec;!*
 ```
-# jdk-11.jdk
+# jdk-11
 ```
 8a9
 >     ChaCha20-Poly1305: [SunJCE]
@@ -930,55 +930,7 @@ Difference against jdk1.8.0_162.jdk as jdk1.8.0_172 was release after jdk-9.
 >     SHA512/224withRSA: [SunRsaSign]
 >     SHA512/256withRSA: [SunRsaSign]
 ```
-# jdk-12.jdk
-```
-7d16
-<     PBE: [SunJCE]
-37c36
-<     RSASSA-PSS: [SunRsaSign]
----
->     RSASSA-PSS: [SunRsaSign, SunJSSE]
-116c115
-<     RSASSA-PSS: [SunRsaSign]
----
->     RSASSA-PSS: [SunRsaSign, SunJSSE]
-149c148
-<     RSASSA-PSS: [SunRsaSign]
----
->     RSASSA-PSS: [SunRsaSign, SunJSSE]
-162a162,167
->     HmacPBESHA224: [SunJCE]
->     HmacPBESHA256: [SunJCE]
->     HmacPBESHA384: [SunJCE]
->     HmacPBESHA512: [SunJCE]
->     HmacPBESHA512/224: [SunJCE]
->     HmacPBESHA512/256: [SunJCE]
-254c259
-<     RSASSA-PSS: [SunRsaSign]
----
->     RSASSA-PSS: [SunRsaSign, SunJSSE]
-264c269
-<     SHA224withRSA: [SunRsaSign]
----
->     SHA224withRSA: [SunRsaSign, SunJSSE]
-269c274
-<     SHA256withRSA: [SunRsaSign]
----
->     SHA256withRSA: [SunRsaSign, SunJSSE]
-272,274c277,279
-<     SHA384withRSA: [SunRsaSign]
-<     SHA512/224withRSA: [SunRsaSign]
-<     SHA512/256withRSA: [SunRsaSign]
----
->     SHA384withRSA: [SunRsaSign, SunJSSE]
->     SHA512/224withRSA: [SunRsaSign, SunJSSE]
->     SHA512/256withRSA: [SunRsaSign, SunJSSE]
-277c282
-<     SHA512withRSA: [SunRsaSign]
----
->     SHA512withRSA: [SunRsaSign, SunJSSE]
-```
-# jdk-12.jdk
+# jdk-12
 ```
 18d17
 <     PBE: [SunJCE]
