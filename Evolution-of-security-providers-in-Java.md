@@ -4,7 +4,7 @@ A little play using KeyStorePlay to discover java security evolution between eac
 mkdir /tmp/sp
 previous=""
 :> /tmp/alldiffs.md
-for JAVA_HOME in $(for v in 1.8 9 10 11 12 13 14 15 16 17 ; do /usr/libexec/java_home -v $v ; done) ; do
+for JAVA_HOME in $(for v in 1.8 9 10 11 12 13 14 15 16 17 18 ; do /usr/libexec/java_home -v $v ; done) ; do
     jvm=${JAVA_HOME%/Contents/Home}
     jvm=${jvm#/Library/Java/JavaVirtualMachines/}
     java -jar target/keystoreplay.jar -s -P > /tmp/sp/$jvm
